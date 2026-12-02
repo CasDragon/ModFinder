@@ -347,6 +347,40 @@
     },
     
     {
+        "Name": "Character Specialisations",
+        "Author": "QuixoticCoyote",
+        "Id": {
+            "Id": "CharacterSpecialisations",
+            "Type": "UMM"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "643"
+            }
+        },
+        "About": "Adds a specialisation choice at character levels 3, 17 and 36 that unlocks new talents and abilities for your normal talent picks.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/643",
+        "Tags": [ "Gameplay", "Content" ]
+    },
+
+    {
+        "Name": "Chemyst Archetype",
+        "Author": "QuixoticCoyote",
+        "Id": {
+            "Id": "Chemyst",
+            "Type": "UMM"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "68"
+            }
+        },
+        "About": "A new tier 1 archetype: a close range class with buffing, healing and attacking abilities which are enhanced by toxin stacks and reward strong planning and positioning.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/68",
+        "Tags": [ "Gameplay", "Content" ]
+    },
+
+    {
         "Name": "Cold Trader Origin",
         "Author": "jonHinkerton",
         "Id": {
@@ -362,6 +396,24 @@
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/163",
         "Tags": [ "Gameplay" ]
     },
+
+    {
+        "Name": "Combined Convictions",
+        "Author": "QuixoticCoyote",
+        "Id": {
+            "Id": "CombinedConvictions",
+            "Type": "UMM"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "614"
+            }
+        },
+        "About": "Lets all three convictions be advanced past rank 2, unlocks dialogue/story decisions, select one unlocked ability per rank, adds new choices based on combinations.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/614",
+        "Tags": [ "Gameplay", "Content" ]
+    },
+
 
     {
         "Name": "Commissar Unleashed",
@@ -691,6 +743,23 @@
     },
 
     {
+        "Name": "Full Respec Mod",
+        "Author": "QuixoticCoyote",
+        "Id": {
+            "Id": "FullRespec",
+            "Type": "UMM"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "691"
+            }
+        },
+        "About": "More polished and complete respec. Uses games character creation screens. Allows all characters to be set to level 0 and have new archetypes and homeworlds selected.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/691",
+        "Tags": [ "Gameplay", "Utilities" ]
+    },
+
+    {
         "Name": "Heavy Bolter Patterned Variants",
         "Author": "Ezfimods",
         "Id": {
@@ -756,6 +825,23 @@
         "About": "8 new lore-friendly Homeworlds available during character creation.",
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/181",
         "Tags": [ "Gameplay", "Homebrew", "Content" ]
+    },
+
+    {
+        "Name": "JOEs Balance Mod",
+        "Author": "QuixoticCoyote",
+        "Id": {
+            "Id": "DifficultyMod",
+            "Type": "UMM"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "634"
+            }
+        },
+        "About": "Seriously improves balance and diffiulty via new customisable settings and optional, well thought out mechanical changes. Fully customisable + presets depending on your desired level of effort",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/634",
+        "Tags": [ "Gameplay", "Content" ]
     },
 
     {
