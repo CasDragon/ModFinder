@@ -106,6 +106,24 @@
         "Tags": [ "Gameplay", "Utilities" ]
     },
 
+
+    {
+        "Name": "Archetype - Enginseer. New class with customisable turret.",
+        "Author": "QuixoticCoyote",
+        "Id": {
+            "Id": "Engineer",
+            "Type": "UMM"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "713"
+            }
+        },
+        "About": "Adds a new archetype which deploys a customisable turret. Full abilities talents and new items.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/713",
+        "Tags": [ "Gameplay", "Content" ]
+    },
+
     {
         "Name": "Arc Rifles As Plasma",
         "Author": "jonHinkerton",
