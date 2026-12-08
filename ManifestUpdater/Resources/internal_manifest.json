@@ -407,11 +407,11 @@
         },
         "Service": {
             "Nexus": {
-                "ModID": "68"
+                "ModID": "681"
             }
         },
         "About": "A new tier 1 archetype: a close range class with buffing, healing and attacking abilities which are enhanced by toxin stacks and reward strong planning and positioning.",
-        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/68",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/681",
         "Tags": [ "Gameplay", "Content" ]
     },
 
