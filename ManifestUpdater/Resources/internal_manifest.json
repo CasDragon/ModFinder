@@ -19,6 +19,23 @@
     },
 
     {
+        "Name": "Additional Hair",
+        "Author": "funnyflanks",
+        "Id": {
+            "Id": "AdditionalHair",
+            "Type": "UMM"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "539"
+            }
+        },
+        "About": "Adds an additional 105 hairstyles into Rogue Trader. Compatible and recommended with Hair Should Move.,"
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/539",
+        "Tags": [ "Visuals" ]
+    },    
+
+    {
         "Name": "Additional Ship Names",
         "Author": "DarthParametric",
         "Id": {
@@ -106,6 +123,22 @@
         "Tags": [ "Gameplay", "Utilities" ]
     },
 
+    {
+        "Name": "Animation overrides",
+        "Author": "aiqa",
+        "Id": {
+            "Id": "Animationoverrides",
+            "Type": "UMM"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "743"
+            }
+        },
+        "About": "Override walk, run, idle and combat animation.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/743",
+        "Tags": [ "Visuals" ]
+    },
 
     {
         "Name": "Archetype - Enginseer. New class with customisable turret.",
@@ -607,6 +640,57 @@
     },
 
     {
+        "Name": "Expanded Animations",
+        "Author": "juliabel",
+        "Id": {
+            "Id": "ExpandedAnimations",
+            "Type": "Owlcat"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "408"
+            }
+        },
+        "About": "Custom cutscenes for different purposes.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/408",
+        "Tags": [ "Visuals" ]
+    },    
+
+    {
+        "Name": "Expanded Canon Portraits",
+        "Author": "expandedcanon",
+        "Id": {
+            "Id": "ExpandedCanonPortraits",
+            "Type": "Owlcat"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "698"
+            }
+        },
+        "About": "374 characters speak to you in dialogue with no portrait. This mod gives them a face, in the game's style; 344 are painted from the character's own 3D model. Every portrait the game already has stays. Your Captain keeps the portrait you chose. No game files change. Optional: 30 redone character creation portraits",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/698",
+        "Tags": [ "Visuals" ]
+    },    
+
+    {
+        "Name": "Expanded Canon Voices",
+        "Author": "expandedcanon",
+        "Id": {
+            "Id": "ExpandedCanonVoices",
+            "Type": "Owlcat"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "702"
+            }
+        },
+        "About": "AI voices for the dialogue Rogue Trader leaves as silent text: 46,000+ lines, 140+ hours, 400+ characters. Your Captain's replies (male or female), the Narrator and the books are spoken too. New in 4.0: in-game switches for the Narrator, the Captain and each companion. No game files change. Windows and Mac. Free.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/702",
+        "Tags": [ "Content" ]
+    },
+    
+    {
         "Name": "Expanded Colony Projects",
         "Author": "jonHinkerton",
         "Id": {
@@ -1072,6 +1156,23 @@
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/223",
         "Tags": [ "Utilities" ]
     },
+
+    {
+        "Name": "Odyssey - Retinue Expeditions",
+        "Author": "iFr34kTM",
+        "Id": {
+            "Id": "OdysseyRetinueExpeditions",
+            "Type": "Owlcat"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "731"
+            }
+        },
+        "About": "Your Body Guards don't wait on the bridge anymore. Odyssey sends them on expeditions while you play - contracts, events with real choices, real risk, real rewards - and adds the Lone Wolf origin. Early days, big plans. Add-on for Body Guards by VesperDuck.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/731",
+        "Tags": [ "Gameplay" ]
+    },    
 
     {
         "Name": "One Handed Staves",
