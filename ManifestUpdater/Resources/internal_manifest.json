@@ -186,7 +186,7 @@
           "ModID": "400"
         }
       },
-      "About": "A collection of 25+ new weapons and equipments with custom and vanilla assets",
+      "About": "A collection of 40+ new weapons and equipments with custom and vanilla assets, including Deamonhammers, Tau weapons, 2-handed Force Swords, Plasma Cannons, Lascannons, Powerfist, Bolt Rifle",
       "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/400",
       "Tags": [ "Gameplay","Content" ]
     },    
@@ -237,7 +237,7 @@
             "ModID": "533"
           }
         },
-        "About": "Facepaints, tattoos and other questionable aesthetic decisions",
+        "About": "Chest sliders, facepaints, tattoos and other questionable aesthetic decisions",
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/533",
         "Tags": [ "Visuals" ]
     },
@@ -941,7 +941,7 @@
                 "ModID": "181"
             }
         },
-        "About": "8 new lore-friendly Homeworlds available during character creation.",
+        "About": "9 new lore-friendly Homeworlds available during character creation.",
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/181",
         "Tags": [ "Gameplay", "Homebrew", "Content" ]
     },
@@ -1220,7 +1220,7 @@
                 "ModID": "188"
             }
         },
-        "About": "Add new homebrewed, lore-friendly custom Origins - Pariah, Augmenticist.",
+        "About": "Add new lore-friendly custom Origins - Pariah, Augmenticist, Unsanctioned Psyker.",
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/188",
         "Tags": [ "Gameplay", "Homebrew", "Content" ]
     },
@@ -1307,7 +1307,7 @@
           "ModID": "218"
         }
       },
-      "About": "Add Telekinesis, Electromancy, Excess, Fate, Decay psychic disciplines - and some Heretical reactivity",
+      "About": "Add Telekinesis, Electromancy, Voidfrost, Excess, Fate, Decay psychic disciplines - and some Heretical reactivity",
       "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/218",
       "Tags": [ "Gameplay", "Homebrew", "Content" ]
     },
