@@ -1432,6 +1432,28 @@
         "Tags": [ "Story" ]
     },
 
+
+    
+    {
+        "Name": "Rogue Trader Bilingual Subtitles",
+        "Author": "Tor7clarity",
+        "Id": {
+            "Id": "RTDualSubMerger",
+            "Type": "UMM"
+        },
+        "Service": {
+            "Github": {
+                "Owner": "Tor7clarity",
+                "RepoName": "RT-Dual-Sub",
+                "ReleaseFilter": "^RTDualSubMerger-[0-9.]+\\.zip$"
+            }
+        },
+        "About": "In-game bilingual subtitles with live language switching, adjustable text size, and a customizable toggle hotkey.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/195",
+        "Tags": [ "Utilities", "UserInterface" ]
+    },
+
+    
     {
         "Name": "Skill Check Assistant",
         "Author": "AlterAsc",
