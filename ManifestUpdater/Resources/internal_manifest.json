@@ -1161,7 +1161,7 @@
         "Name": "Odyssey - Retinue Expeditions",
         "Author": "iFr34kTM",
         "Id": {
-            "Id": "OdysseyRetinueExpeditions",
+            "Id": "Odyssey",
             "Type": "Owlcat"
         },
         "Service": {
@@ -1169,7 +1169,7 @@
                 "ModID": "731"
             }
         },
-        "About": "Your Body Guards don't wait on the bridge anymore. Odyssey sends them on expeditions while you play - contracts, events with real choices, real risk, real rewards - and adds the Lone Wolf origin. Early days, big plans. Add-on for Body Guards by VesperDuck.",
+        "About": "Send guards or soldiers on expeditions while you play - contracts, events with real choices, real risk, real rewards. Adds the Lone Wolf origin and class. Works with Body Guards or Von Valancius Private Army.",
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/731",
         "Tags": [ "Gameplay" ]
     },    
