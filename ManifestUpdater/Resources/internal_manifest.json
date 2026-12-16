@@ -1416,6 +1416,23 @@
     },
     
     {
+        "Name": "Rogue Trader - Roguelike",
+        "Author": "Ivam",
+        "Id": {
+            "Id": "RTArena",
+            "Type": "UMM"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "807"
+            }
+        },
+        "About": "A roguelike combat mode separate from the main story: 28 rounds, a choice of loot after every win, and unlocks that carry over between runs.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/807",
+        "Tags": [ "Content", "Gameplay", "AICoded" ]
+    },
+
+    {
         "Name": "Rogue Trader Happier Endings",
         "Author": "Gaius",
         "Id": {
