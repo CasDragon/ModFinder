@@ -258,6 +258,26 @@
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/210",
         "Tags": [ "Gameplay" ]
     },
+    
+    {
+        "Name": "Betray Marazhai For Yremeryss (Romance)",
+        "Author": "Cavendicoo",
+        "Id": {
+          "Id": "BetrayMarazhaiForYremeryss",
+          "Type": "Owlcat"
+        },
+        "Service": {
+          "Nexus": {
+            "ModID": "712"
+          }
+        },
+        "About": "Adds an alternative romance encounter and ending involving Yremeryss.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/712",
+        "Tags": [
+          "Romance",
+          "Story"
+        ]
+    },
 
     {
         "Name": "Better Escort Ships",
@@ -499,6 +519,26 @@
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/267",
         "Tags": [ "Gameplay" ]
     },
+    
+      {
+        "Name": "Custom Companion Death BGM",
+        "Author": "Cavendicoo",
+        "Id": {
+          "Id": "GuanYuOnCompanionDown",
+          "Type": "Owlcat"
+        },
+        "Service": {
+          "Nexus": {
+            "ModID": "729"
+          }
+        },
+        "About": "Plays a customizable music track when a companion falls in combat.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/729",
+        "Tags": [
+          "Audio",
+          "Gameplay"
+        ]
+      },
 
     {
         "Name": "Custom Escorts",
@@ -809,23 +849,6 @@
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/593",
         "Tags": [ "Gameplay", "Bugfix", "UserInterface", "Utilities" ]
     },
-
-    {
-        "Name": "Flame Weapon Expert Fix",
-        "Author": "Seroster",
-        "Id": {
-            "Id": "Flamer Fix 2",
-            "Type": "Owlcat"
-        },
-        "Service": {
-            "Nexus": {
-                "ModID": "171"
-            }
-        },
-        "About": "A small fix for Flame Weapon Expert not affecting 3 of the unique flamers.  ",
-        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/171",
-        "Tags": [ "Utilities" ]
-    },
     
     {
         "Name": "Fix Dollroom Render Resolution",
@@ -928,6 +951,26 @@
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/261",
         "Tags": [ "Content" ]
     },
+    
+      {
+        "Name": "Heinrix Marazhai Threesome and Romance Bugfix",
+        "Author": "Cavendicoo",
+        "Id": {
+          "Id": "HeinrixMarazhaiThreesomeRomanceFix",
+          "Type": "Owlcat"
+        },
+        "Service": {
+          "Nexus": {
+            "ModID": "714"
+          }
+        },
+        "About": "Adds a threesome event, fixes Heinrix and Marazhai romance bugs, and adds an outfit for Marazhai.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/714",
+        "Tags": [
+          "Romance",
+          "Bugfix"
+        ]
+      },
 
     {
         "Name": "Homeworlds of the Expanse",
@@ -945,6 +988,46 @@
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/181",
         "Tags": [ "Gameplay", "Homebrew", "Content" ]
     },
+    
+      {
+        "Name": "I Am the Emperor Chinese Enhance",
+        "Author": "Cavendicoo",
+        "Id": {
+          "Id": "IAmtheEmperorChineseEnhance",
+          "Type": "UMM"
+        },
+        "Service": {
+          "Nexus": {
+            "ModID": "758"
+          }
+        },
+        "About": "Enhances Simplified Chinese dialogue with imperial forms of address, configurable wording, and localization corrections.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/758",
+        "Tags": [
+          "UserInterface",
+          "Miscellaneous"
+        ]
+      },
+        
+      {
+        "Name": "Infernus Master Einrich Romance",
+        "Author": "Cavendicoo",
+        "Id": {
+          "Id": "EinrichRomance",
+          "Type": "Owlcat"
+        },
+        "Service": {
+          "Nexus": {
+            "ModID": "652"
+          }
+        },
+        "About": "Adds a romance storyline for Infernus Master Einrich Monteg.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/652",
+        "Tags": [
+          "Romance",
+          "Story"
+        ]
+      },
 
     {
         "Name": "Kibellah Hairstyle Switch",
@@ -1085,7 +1168,25 @@
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/354",
         "Tags": [ "Visuals" ]
     },
-
+    
+      {
+        "Name": "More Voiced Lines For Marazhai",
+        "Author": "Cavendicoo",
+        "Id": {
+          "Id": "MoreVoicedLinesForMarazhai",
+          "Type": "Owlcat"
+        },
+        "Service": {
+          "Nexus": {
+            "ModID": "821"
+          }
+        },
+        "About": "Adds 34 voiced Marazhai dialogue lines recorded by his original voice actor.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/821",
+        "Tags": [
+          "Audio"
+        ]
+      },
 
     {
         "Name": "Multiplayer Stability",
