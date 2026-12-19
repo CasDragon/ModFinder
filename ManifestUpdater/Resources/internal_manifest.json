@@ -520,26 +520,6 @@
         "Tags": [ "Gameplay" ]
     },
     
-      {
-        "Name": "Custom Companion Death BGM",
-        "Author": "Cavendicoo",
-        "Id": {
-          "Id": "GuanYuOnCompanionDown",
-          "Type": "Owlcat"
-        },
-        "Service": {
-          "Nexus": {
-            "ModID": "729"
-          }
-        },
-        "About": "Plays a customizable music track when a companion falls in combat.",
-        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/729",
-        "Tags": [
-          "Audio",
-          "Gameplay"
-        ]
-      },
-
     {
         "Name": "Custom Escorts",
         "Author": "jonHinkerton",
