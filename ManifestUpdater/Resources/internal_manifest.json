@@ -209,6 +209,23 @@
     },
 
     {
+        "Name": "Auto Level-Up and Auto-Equip - Meta Builds (DLC1-DLC4)",
+        "Author": "142521asd",
+        "Id": {
+            "Id": "AutoLevelUpPro",
+            "Type": "UMM"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "737"
+            }
+        },
+        "About": "One-click Auto Level-Up (28 Meta Builds + rt-planner.pages.dev import) and Smart Auto-Equip (BiS gear, dynamic adaptation, familiars) for v1.7+ (DLC1-DLC4).",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/737",
+        "Tags": [ "Utilities", "Gameplay" ]
+    },
+
+    {
         "Name": "Banters Diversity",
         "Author": "juliabel",
         "Id": {
