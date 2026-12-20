@@ -518,24 +518,6 @@
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/614",
         "Tags": [ "Gameplay", "Content" ]
     },
-
-
-    {
-        "Name": "Commissar Unleashed",
-        "Author": "Page",
-        "Id": {
-            "Id": "CommissarUnleashed",
-            "Type": "Owlcat"
-        },
-        "Service": {
-            "Nexus": {
-                "ModID": "267"
-            }
-        },
-        "About": "New talents for the Commissar origin and a rework of its main ability.",
-        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/267",
-        "Tags": [ "Gameplay" ]
-    },      
     
     {
         "Name": "Custom Companion Death BGM",
