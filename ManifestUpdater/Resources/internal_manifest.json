@@ -535,7 +535,27 @@
         "About": "New talents for the Commissar origin and a rework of its main ability.",
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/267",
         "Tags": [ "Gameplay" ]
-    },
+    },      
+    
+    {
+        "Name": "Custom Companion Death BGM",
+        "Author": "Cavendicoo",
+        "Id": {
+          "Id": "GuanYuOnCompanionDown",
+          "Type": "Owlcat"
+        },
+        "Service": {
+          "Nexus": {
+            "ModID": "729"
+          }
+        },
+        "About": "Plays a customizable music track when a companion falls in combat.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/729",
+        "Tags": [
+          "Audio",
+          "Gameplay"
+        ]
+      },
     
     {
         "Name": "Custom Escorts",
@@ -1178,8 +1198,27 @@
             "ModID": "821"
           }
         },
-        "About": "Adds 34 voiced Marazhai dialogue lines recorded by his original voice actor.",
+        "About": "Adds more voiced dialogue for Marazhai using livestream recordings by his original VA, Will de Renzy-Marti.",
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/821",
+        "Tags": [
+          "Audio"
+        ]
+      },
+    
+      {
+        "Name": "More Voiced Lines In Commorragh",
+        "Author": "Cavendicoo",
+        "Id": {
+          "Id": "MoreVoicedLinesInCommorragh",
+          "Type": "Owlcat"
+        },
+        "Service": {
+          "Nexus": {
+            "ModID": "830"
+          }
+        },
+        "About": "Adds a lot of new voiced lines for Yremeryss, Nocturne, Tervantias and Nazrakhei, recorded by Marazhai's VA, Will de Renzy-Marti.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/830",
         "Tags": [
           "Audio"
         ]
