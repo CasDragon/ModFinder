@@ -1150,23 +1150,6 @@
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/165",
         "Tags": [ "Utilities" ]
     },
-
-    {
-        "Name": "More Hair Colors",
-        "Author": "Ezfi",
-        "Id": {
-            "Id": "EzfiMoreHairColors",
-            "Type": "Owlcat"
-        },
-        "Service": {
-            "Nexus": {
-                "ModID": "354"
-            }
-        },
-        "About": "Adds 21 new hair colors to the character creator.",
-        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/354",
-        "Tags": [ "Visuals" ]
-    },
     
       {
         "Name": "More Voiced Lines For Marazhai",
