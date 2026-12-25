@@ -399,6 +399,24 @@
     },
 
     {
+        "Name": "Buff Helper",
+        "Author": "RedCrow",
+        "Id": {
+            "Id": "BuffHelper",
+            "Type": "UMM"
+        },
+        "Service": {
+            "Github": {
+                "Owner": "RedCrow108",
+                "RepoName": "RT-Buff-Helper"
+            }
+        },
+        "About": "Highlights allies who already have a matching buff when you select a supported single-target ability.",
+        "HomepageUrl": "https://github.com/RedCrow108/RT-Buff-Helper",
+        "Tags": [ "UserInterface" ]
+    },
+
+    {
         "Name": "Build All Projects",
         "Author": "jonHinkerton",
         "Id": {
