@@ -712,6 +712,7 @@ namespace ModFinder
       {
         Logger.Log.Error("Install from file failed.", ex);
       }
+    }
 
     private void ShowInstalledToggle_Click(object sender, RoutedEventArgs e)
     {
