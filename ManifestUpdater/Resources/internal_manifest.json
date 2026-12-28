@@ -1293,6 +1293,26 @@
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/223",
         "Tags": [ "Utilities" ]
     },
+    
+      {
+        "Name": "Nocturne Companion",
+        "Author": "Cavendicoo",
+        "Id": {
+          "Id": "NocturneCompanion",
+          "Type": "Owlcat"
+        },
+        "Service": {
+          "Nexus": {
+            "ModID": "922"
+          }
+        },
+        "About": "A full companion mod for Nocturne of Oblivion including bridge conversation, combat and build, companion reactions, farewell and everything.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/922",
+        "Tags": [
+          "Story",
+          "Gameplay"
+        ]
+      },
 
     {
         "Name": "Odyssey - Retinue Expeditions",
