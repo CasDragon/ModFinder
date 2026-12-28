@@ -765,6 +765,23 @@
     },
     
     {
+        "Name": "Expanse Asset Pack",
+        "Author": "OdinThePine",
+        "Id": {
+            "Id": "ExpanseAssetPack",
+            "Type": "Owlcat"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "884"
+            }
+        },
+        "About": "Mod resource, various assets from external games.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/884",
+        "Tags": [ "Miscellaneous" ]
+    },
+    
+    {
         "Name": "Faster Area Loads",
         "Author": "ADDB",
         "Id": {
@@ -1643,6 +1660,23 @@
         "About": "Replaces the flat holographic disc in the inventory and character creation screens with a classic tabletop-style miniature base.",
         "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/406",
         "Tags": [ "Visuals" ]
+    },
+
+    {
+        "Name": "Tales of the Expanse",
+        "Author": "OdinThePine",
+        "Id": {
+            "Id": "TalesOfTheExpanse",
+            "Type": "Owlcat"
+        },
+        "Service": {
+            "Nexus": {
+                "ModID": "868"
+            }
+        },
+        "About": "Stryxis, Ork Pirate Spaceships, Hollow Men - and other exotic encounters.",
+        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/868",
+        "Tags": [ "Gameplay" ]
     },
 
     {
