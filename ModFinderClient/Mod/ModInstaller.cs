@@ -266,42 +266,6 @@ namespace ModFinder.Mod
         Logger.Log.Verbose($"Finished creating mod directory. \"{destination}\"");
       }
 
-      static void ExtractInParts(string path, string destination)
-      {
-        Logger.Log.Verbose("Starting to extract in parts");
-
-        using var stream = File.OpenRead(path);
-        using var archive = ArchiveFactory.OpenArchive(stream);
-
-        foreach (var part in archive.Entries)
-        {
-          if (part.ToString() != "")
-          {
-            var extPath = Path.Combine(destination, part.ToString());
-            try
-            {
-              part.WriteToFile(extPath, new ExtractionOptions()
-              {
-                ExtractFullPath = true,
-                Overwrite = true
-              });
-            }
-            catch (DirectoryNotFoundException)
-            {
-              var tempPath = extPath.Replace(part.ToString(), "");
-              Directory.CreateDirectory(tempPath);
-            }
-            catch (Exception ex)
-            {
-              Logger.Log.Verbose("[Line 275] Destination is - " + destination.ToString());
-              Logger.Log.Verbose("[Line 276] File is - " + part.ToString());
-              Logger.Log.Verbose("[Line 277] Full path is - " + extPath.ToString());
-              Logger.Log.Verbose(ex.ToString());
-            }
-          }
-        }
-      }
-
       //Non-portrait mods just extract to the destination directory
       if (modType != ModType.Portrait)
       {
@@ -311,83 +275,20 @@ namespace ModFinder.Mod
           {
             using var stream = File.OpenRead(path);
             using var archive = ArchiveFactory.OpenArchive(stream);
-
-            if (rootInZip != null)
+            if (modType == ModType.Owlcat)
             {
-              Logger.Log.Verbose("Extracting the archive with root folder in pieces");
-              Directory.CreateDirectory(destination);
-              if (modType == ModType.Owlcat)
-              {
-                Directory.CreateDirectory(Path.Combine(destination, "Assemblies"));
-                Directory.CreateDirectory(Path.Combine(destination, "Blueprints"));
-                Directory.CreateDirectory(Path.Combine(destination, "Bundles"));
-                Directory.CreateDirectory(Path.Combine(destination, "Localization"));
-              }
-              foreach (var entry in archive.Entries)
-              {
-                string relativepath = Path.GetRelativePath(rootInZip, entry.ToString());
-                if (relativepath.Contains(".."))
-                  continue;
-                string entryDest = Path.Combine(destination, relativepath);
-                if (entry.IsDirectory)
-                {
-                  Directory.CreateDirectory(entryDest);
-                }
-                else
-                {
-                  try
-                  {
-                    entry.WriteToFile(entryDest, new ExtractionOptions()
-                    {
-                      ExtractFullPath = true,
-                      Overwrite = true
-                    });
-                  }
-                  catch (DirectoryNotFoundException)
-                  {
-                    Directory.CreateDirectory(Path.GetDirectoryName(entryDest));
-                    entry.WriteToFile(entryDest, new ExtractionOptions()
-                    {
-                      ExtractFullPath = true,
-                      Overwrite = true
-                    });
-                  }
-                  catch (Exception ex)
-                  {
-                    Logger.Log.Verbose(ex.ToString());
-                  }
-                }
-              }
+              Directory.CreateDirectory(Path.Combine(destination, "Assemblies"));
+              Directory.CreateDirectory(Path.Combine(destination, "Blueprints"));
+              Directory.CreateDirectory(Path.Combine(destination, "Bundles"));
+              Directory.CreateDirectory(Path.Combine(destination, "Localization"));
             }
-            else
-            {
-              Logger.Log.Verbose(destination);
-              Directory.CreateDirectory(destination);
-              if (modType == ModType.Owlcat)
-              {
-                Directory.CreateDirectory(Path.Combine(destination, "Assemblies"));
-                Directory.CreateDirectory(Path.Combine(destination, "Blueprints"));
-                Directory.CreateDirectory(Path.Combine(destination, "Bundles"));
-                Directory.CreateDirectory(Path.Combine(destination, "Localization"));
-              }
-              archive.WriteToDirectory(destination, new ExtractionOptions()
-              {
-                ExtractFullPath = true,
-                Overwrite = true
-              });
-            }
-
+            ExtractEntries(archive, destination, rootInZip);
           });
-        }
-        catch (IOException ex)
-        {
-          Logger.Log.Verbose("[Line 311] Destination is - " + destination.ToString());
-          Logger.Log.Verbose(ex.ToString());
-          ExtractInParts(path, destination);
         }
         catch (Exception ex)
         {
           Logger.Log.Error(ex.ToString());
+          return new($"Failed to extract mod: {ex.Message}");
         }
       }
       else
@@ -395,7 +296,7 @@ namespace ModFinder.Mod
         var enumeratedFolders = Directory.EnumerateDirectories(Path.Combine(Main.RTDataDir, "Portraits"));
         var PortraitFolder = Path.Combine(Main.RTDataDir, "Portraits");
         var tmpFolder = Path.Combine(Environment.GetEnvironmentVariable("TMP"), Guid.NewGuid().ToString());
-        archive.WriteToDirectory(tmpFolder);
+        ExtractEntries(archive, tmpFolder);
         if (Directory.EnumerateDirectories(tmpFolder).Count() <= 1)
         {
           tmpFolder = Path.Combine(tmpFolder, "Portraits");
@@ -412,7 +313,7 @@ namespace ModFinder.Mod
           }
           var newPortraitFolderPath = Path.Combine(PortraitFolder, builtString);
           Directory.Move(portraitFolder, newPortraitFolderPath);
-          ModFinder.Util.IOTool.Write(earMark, Path.Combine(newPortraitFolderPath, "Earmark.json"));
+          IOTool.Write(earMark, Path.Combine(newPortraitFolderPath, "Earmark.json"));
         }
         Directory.Delete(tmpFolder);
       }
@@ -426,7 +327,45 @@ namespace ModFinder.Mod
       Logger.Log.Info($"{viewModel?.Name} successfully installed with version {viewModel?.InstalledVersion}.");
       return new(InstallState.Installed);
     }
+    private static void ExtractEntries(IArchive archive, string destination, string rootInZip = null)
+    {
+      var destRoot = Path.GetFullPath(destination) + Path.DirectorySeparatorChar;
+      var prefix = rootInZip?.Replace('\\', '/') ?? "";
+      Directory.CreateDirectory(destRoot);
+
+      foreach (var entry in archive.Entries)
+      {
+        var key = entry.Key?.Replace('\\', '/');
+        if (key != null && !key.StartsWith(prefix, StringComparison.Ordinal))
+          continue; // outside the mod's root folder
+
+        var relative = key?[prefix.Length..].TrimStart('/');
+        if (string.IsNullOrWhiteSpace(relative))
+        {
+          Logger.Log.Verbose($"Skipping entry with key \"{entry.Key}\"");
+          continue;
+        }
+
+        var target = Path.GetFullPath(Path.Combine(destRoot, relative));
+        if (!target.StartsWith(destRoot, StringComparison.OrdinalIgnoreCase))
+        {
+          Logger.Log.Verbose($"Skipping entry outside destination: \"{entry.Key}\"");
+          continue;
+        }
+
+        if (entry.IsDirectory)
+        {
+          Directory.CreateDirectory(target);
+        }
+        else
+        {
+          Directory.CreateDirectory(Path.GetDirectoryName(target));
+          entry.WriteToFile(target, new ExtractionOptions { Overwrite = true });
+        }
+      }
+    }
   }
+
 
   public class InstallResult
   {
