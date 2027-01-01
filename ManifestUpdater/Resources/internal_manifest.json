@@ -748,23 +748,6 @@
     },
     
     {
-        "Name": "Expanded Colony Projects",
-        "Author": "jonHinkerton",
-        "Id": {
-            "Id": "jhColonyProjects",
-            "Type": "Owlcat"
-        },
-        "Service": {
-            "Nexus": {
-                "ModID": "180"
-            }
-        },
-        "About": "More projects to keep your colonies busy with.",
-        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/180",
-        "Tags": [ "Content" ]
-    },
-    
-    {
         "Name": "Expanse Asset Pack",
         "Author": "OdinThePine",
         "Id": {
