@@ -1261,23 +1261,6 @@
     },
 
     {
-        "Name": "No Capes",
-        "Author": "jonHinkerton",
-        "Id": {
-            "Id": "jhNoCloaks",
-            "Type": "UMM"
-        },
-        "Service": {
-            "Nexus": {
-                "ModID": "221"
-            }
-        },
-        "About": "No Capes - Edna Mode",
-        "HomepageUrl": "https://www.nexusmods.com/warhammer40kroguetrader/mods/221",
-        "Tags": [ "Utilities" ]
-    },
-
-    {
         "Name": "No Weapons On Backs",
         "Author": "jonHinkerton",
         "Id": {
